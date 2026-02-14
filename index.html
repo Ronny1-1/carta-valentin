@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>San Valentín</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="envelope-wrapper" onclick="openEnvelope()">
+        <div class="envelope" id="envelope">
+            <div class="lid"></div>
+            <div class="card">
+                <p>Feliz San Valentín</p>
+                <strong>Grupo de Impuestos</strong>
+            </div>
+            <div class="heart"></div>
+        </div>
+    </div>
+    <script>
+        function openEnvelope() {
+            document.getElementById('envelope').classList.toggle('open');
+        }
+    </script>
+</body>
+</html>
